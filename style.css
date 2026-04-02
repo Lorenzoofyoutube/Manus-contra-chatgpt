@@ -1,0 +1,86 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdf2f2;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    color: #ff6b6b;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+#countdown {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.time-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+    min-width: 80px;
+}
+
+.time-block span {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #ff6b6b;
+}
+
+.time-block label {
+    font-size: 1rem;
+    color: #777;
+    text-transform: uppercase;
+}
+
+#easter-date-text {
+    font-size: 1.2rem;
+    color: #555;
+    margin-top: 20px;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* Responsividade para celular */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    .time-block span {
+        font-size: 2rem;
+    }
+    
+    .time-block label {
+        font-size: 0.8rem;
+    }
+}
